@@ -1,0 +1,32 @@
+# Never commit credentials or identity material
+*.key
+*.pem
+.env
+.env.*
+nsec*
+identity*.txt
+
+# Buzz local state
+.buzz/
+!workspace-template/
+
+# Build artefacts from tools/
+img/
+*.pdf.tmp
+slide-*.jpg
+slide-*.png
+thumbnails*.jpg
+
+# Node
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
